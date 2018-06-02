@@ -17,7 +17,7 @@ Entware-ng是一个适用于嵌入式系统的软件包库，使用opkg包管理
 
 我们的设备本身的储存较少，而且如果哪天崩了，数据还有找不回的风险，所以我们一般把软件包和程序安装到U盘之类的外置设备上，所以需要对它格式化为ext4，NTFS格式不推荐使用
 
-格式化教程：[如何格式化U盘](https://github.com/xzhih/ONMP/blob/master/format-partition.md)
+[如何在路由器上格式化 U 盘为 ext4](https://github.com/xzhih/ONMP/wiki/如何在路由器上格式化-U-盘为-ext4)
 
 ## U盘挂载
 
