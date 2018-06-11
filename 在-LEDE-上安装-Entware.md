@@ -70,7 +70,7 @@ $ mount -o bind /mnt/onmp/opt /opt
 
 **2. 运行 Entware 安装命令**
 
-不同的 CPU 平台有不同的命令，CPU 平台可以使用 `uname -m` 命令查看
+不同的 CPU 平台有不同的命令，可以使用 `uname -m` 命令查看平台
 
 - armv5
 
