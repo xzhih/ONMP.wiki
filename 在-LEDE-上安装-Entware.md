@@ -160,6 +160,6 @@ Updated list of available packages in /opt/var/opkg-lists/packages # 成功
 
 **参考**
 
-[Install on Synology NAS](https://github.com/Entware-ng/Entware-ng/wiki/Install-on-Synology-NAS)
+[Install on Synology NAS](https://github.com/Entware/Entware/wiki/Install-on-Synology-NAS)
 
 [How To Configure Routers Asus RT-N56U/RT-N65U For Entware Usage](https://bitbucket.org/padavan/rt-n56u/wiki/EN/HowToConfigureEntware)
