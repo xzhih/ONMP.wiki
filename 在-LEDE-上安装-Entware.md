@@ -1,7 +1,7 @@
 
-Entware-ng是一个适用于嵌入式系统的软件包库，使用opkg包管理系统进行管理，现在在官方的源上已经有超过2000个软件包了，可以说是非常的丰富
+Entware 是一个适用于嵌入式系统的软件包库，使用 opkg 包管理系统进行管理，现在在官方的源上已经有超过 2000 个软件包了，可以说是非常的丰富
 
-官方地址：[Entware-ng](http://entware.net/about/)
+官方地址：[Entware](https://entware.net/)
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
@@ -16,7 +16,7 @@ Entware-ng是一个适用于嵌入式系统的软件包库，使用opkg包管理
 
 ## U盘格式化
 
-我们的设备本身的储存较少，而且如果哪天崩了，数据还有找不回的风险，所以我们一般把软件包和程序安装到U盘之类的外置设备上，所以需要对它进行格式化，NTFS格式我个人不推荐使用
+我们的设备本身的储存较少，而且如果哪天崩了，数据还有找不回的风险，所以我们一般把软件包和程序安装到U盘之类的外置设备上，所以需要对它进行格式化，NTFS 格式我个人不推荐使用
 
 [如何在路由器上格式化 U 盘为 ext4](https://github.com/xzhih/ONMP/wiki/如何在路由器上格式化-U-盘为-ext4)
 
@@ -50,11 +50,11 @@ mount -a # 在exit 0之前添加命令，开机后自动执行挂载
 exit 0
 ```
 
-## 安装和使用 Entware-ng
+## 安装和使用 Entware
 
 **1. 挂载opt**
 
-在U盘上创建一个空的opt文件夹
+在 U 盘上创建一个空的 opt 文件夹
 
 ```bash
 $ mkdir /mnt/onmp/opt
@@ -70,7 +70,7 @@ $ mount -o bind /mnt/onmp/opt /opt
 
 **2. 运行 Entware-ng 安装命令**
 
-不同的CPU平台有不同的命令
+不同的 CPU 平台有不同的命令
 
 - armv5
 
@@ -102,7 +102,7 @@ $ wget -O - http://bin.entware.net/x64-k3.2/installer/generic.sh | /bin/sh
 $ wget -O - http://bin.entware.net/mipselsf-k3.4/installer/generic.sh | /bin/sh
 ```
 
-在输入命令之后之后会自己跑起来，出现以下结果就代表成功，没成功的记得把U盘上的opt文件夹清空再来
+在输入命令之后之后会自己跑起来，出现以下结果就代表成功，没成功的记得把 U 盘上的 opt 文件夹清空再来
 
 ```bash
 Info: Congratulations!
@@ -127,7 +127,7 @@ mount -o bind /mnt/onmp/opt /opt
 . /opt/etc/profile
 ```
 
-这样开机之后将会添加 `/opt/bin` 和 `/opt/sbin` 到环境变量PATH里
+这样开机之后将会添加 `/opt/bin` 和 `/opt/sbin` 到环境变量 PATH 里
 
 **5. 重启**
 
@@ -136,23 +136,23 @@ mount -o bind /mnt/onmp/opt /opt
 ```bash
 # 检查环境变量
 $ echo $PATH
-/opt/bin:/opt/sbin:/usr/sbin:/usr/bin:/sbin:/bin # 可以看到已经有/opt的路径了
+/opt/bin:/opt/sbin:/usr/sbin:/usr/bin:/sbin:/bin # 可以看到已经有 /opt 的路径了
 
 # 检查 `/opt` 挂载情况
 $ df -h
-/dev/sda1               975.5M     13.9M    895.2M   2% /mnt/onmp # U盘挂载成功
-/dev/sda1               975.5M     13.9M    895.2M   2% /opt # opt挂载成功
+/dev/sda1               975.5M     13.9M    895.2M   2% /mnt/onmp # U 盘挂载成功
+/dev/sda1               975.5M     13.9M    895.2M   2% /opt # opt 挂载成功
 
 # opkg 更新数据
 $ opkg update
-Downloading http://pkg.entware.net/binaries/x86-64/Packages.gz # 默认从entware下载
+Downloading http://pkg.entware.net/binaries/x86-64/Packages.gz # 默认从 entware 下载
 Updated list of available packages in /opt/var/opkg-lists/packages # 成功
 ```
 
-经过以上步骤，已经可以从 `Entware-ng` 上进行下载安装包并安装到U盘上
+经过以上步骤，已经可以从 `Entware` 上进行下载安装包并安装到U盘上
 
-这下可以享受丰富的软件包，还不占用内部储存空间，非常适合LEDE软路由
-我的onmp一键包也可以在LEDE上使用了
+这下可以享受丰富的软件包，还不占用内部储存空间，非常适合 LEDE 软路由
+我的 onmp 一键包也可以在 LEDE 上使用了
 
 ## Tips
 
