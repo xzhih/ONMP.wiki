@@ -3,17 +3,6 @@ Entware 是一个适用于嵌入式系统的软件包库，使用 opkg 包管理
 
 官方地址：[Entware](https://entware.net/)
 
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**目录**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
-
-- [U盘格式化](#u%E7%9B%98%E6%A0%BC%E5%BC%8F%E5%8C%96%E5%8F%AF%E9%80%89)
-- [U盘挂载](#u%E7%9B%98%E6%8C%82%E8%BD%BD)
-- [安装和使用 Entware](#%E5%AE%89%E8%A3%85%E5%92%8C%E4%BD%BF%E7%94%A8-entware)
-- [Tips](#tips)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 ## U盘格式化
 
 我们的设备本身的储存较少，而且如果哪天崩了，数据还有找不回的风险，所以我们一般把软件包和程序安装到U盘之类的外置设备上，所以需要对它进行格式化，NTFS 格式我个人不推荐使用
