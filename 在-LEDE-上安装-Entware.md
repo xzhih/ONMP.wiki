@@ -20,7 +20,32 @@ Entware 是一个适用于嵌入式系统的软件包库，使用 opkg 包管理
 
 [如何在路由器上格式化 U 盘为 ext4](https://github.com/xzhih/ONMP/wiki/如何在路由器上格式化-U-盘为-ext4)
 
-## U盘挂载
+## 一键安装
+
+用以下命令可以实现一键安装，此脚本只支持 ext4 分区
+
+运行命令，选择要安装到的分区，等待安装完成
+
+```shell 
+$ sh -c "$(curl -kfsSL https://raw.githubusercontent.com/xzhih/ONMP/master/lede-ent.sh)"
+```
+
+如果提示找不到 curl 命令，可以用下面这个方法
+
+```shell
+$ cd /tmp
+$ wget -c -O https://raw.githubusercontent.com/xzhih/ONMP/master/lede-ent.sh
+$ chmod +x ./lede-ent.sh
+$ ./lede-ent.sh
+```
+
+一键安装如果出错，或者重启后 Entware 失效，可以使用下面的手动安装
+
+## 手动安装
+
+手动安装可一键安装不同，一键安装使用软连接 opt 的方式，而手动则是以挂载点的方式，可以说更稳定
+
+### U盘挂载
 
 分区、格式都没问题之后，开始挂载
 
@@ -50,7 +75,7 @@ mount -a # 在exit 0之前添加命令，开机后自动执行挂载
 exit 0
 ```
 
-## 安装和使用 Entware
+### 安装和使用 Entware
 
 **1. 挂载opt**
 
